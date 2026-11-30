@@ -1,0 +1,6 @@
+bin/
+*.exe
+*.db
+*.db-wal
+*.db-shm
+.cathulhu/
